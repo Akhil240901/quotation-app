@@ -42,7 +42,7 @@ export const DEFAULT_RATES: Record<string, number> = {
   'UPVC:3 Track (4 Shutter)': 650,
   'UPVC:Openable': 580,
   'UPVC:French Door': 680,
-  'Ventilation':420,
+  'Ventilation': 420,
 };
 
 export const GLASS_OPTIONS = [
@@ -101,7 +101,7 @@ export const DEFAULT_TERMS: string[] = [
   'The prices are based on the sizes provided by the customer. The prices are valid for variation in sizes up to +/- 30mm per window provided the design and style of product remains unchanged. The customer will be charged on pro-rate basis for difference between the actual sizes and given sizes, if any, beyond the above variation.',
   'After handovering the windows, cleaning not our scope.',
   'Windows security tape should be removed while installing windows freely. After installation security tape removed by us shall be chargeable per window Rs. 100.',
-  'If any other commitments given by our sales team, before placing order please call us. Cell : +91 9923346516',
+  'If any other commitments given by our sales team, before placing order please call us. Cell : +91 9307506947',
   'After handovering windows, if any service required related to windows & doors, that shall be chargeable. Per visit - Rs. 350.',
   'Material unloading & storage should be client\'s scope.',
   'All disputes shall be subject to Gondia jurisdiction only.'

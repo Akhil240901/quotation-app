@@ -316,7 +316,7 @@ export const QuotationPreview: React.FC<QuotationPreviewProps> = ({
             <p><strong className="text-slate-900">6.</strong> Windows security tape should be remove while installing windows freely, After installation security tape will be removed by us that should be chargeable per window Rs. 100.</p>
 
             {/* 7. Sales commitments */}
-            <p><strong className="text-slate-900">7.</strong> If any other commitments given by our sales team, before placing order please call us. Cell : <strong className="text-slate-900 font-mono">+91 9923346516</strong></p>
+            <p><strong className="text-slate-900">7.</strong> If any other commitments given by our sales team, before placing order please call us. Cell : <strong className="text-slate-900 font-mono">+91 9307506947</strong></p>
 
             {/* 8. Service visit */}
             <p><strong className="text-slate-900">8.</strong> After handovering windows, If any service require related to windows & doors, that should be chargeable. Per visit - <strong>Rs. 350</strong>.</p>
@@ -368,7 +368,7 @@ export const QuotationPreview: React.FC<QuotationPreviewProps> = ({
 
           <div className="text-left sm:text-right w-full sm:w-auto">
             <p className="font-semibold text-slate-900 font-mono uppercase text-[11px] mb-2 sm:mb-8 break-words max-w-full sm:max-w-xs sm:ml-auto">
-              For {company.name} / SHRI RAM GLASS
+              For {company.name}
             </p>
             <p className="text-[11px] font-semibold text-slate-900 border-t border-slate-400 pt-1 w-full sm:w-48 text-center sm:ml-auto mt-4 sm:mt-0">
               Authorized Signatory
