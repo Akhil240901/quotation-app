@@ -112,9 +112,7 @@ export const QuotationPreview: React.FC<QuotationPreviewProps> = ({
         <div className="mb-4 sm:mb-6">
           <div className="text-xs uppercase font-mono tracking-wider font-bold text-slate-900 pb-2 border-b border-slate-300 flex flex-col sm:flex-row sm:items-center justify-between gap-1">
             <span>Schedule of Windows & Openings</span>
-            <span className="text-[11px] text-slate-500 font-normal">
-              Formula: (Width ÷ {divisionFactor}) × (Height ÷ {divisionFactor}) = Sq.Ft
-            </span>
+
           </div>
 
           <div className="divide-y divide-slate-200">

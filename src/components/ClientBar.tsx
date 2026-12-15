@@ -86,12 +86,7 @@ export const ClientBar: React.FC<ClientBarProps> = ({
           <div className="flex sm:hidden text-[10px] text-slate-500 font-mono">
             ÷ {divisionFactor}² sq.ft
           </div>
-          <div className="hidden sm:flex items-center space-x-1.5 text-xs text-slate-500 bg-slate-50 border border-slate-200 px-2.5 py-1 rounded">
-            <span className="font-mono text-[11px] text-slate-600">Formula:</span>
-            <span className="font-mono font-medium text-brand-700 bg-brand-50 px-1 py-0.5 rounded border border-brand-200">
-              (W / {divisionFactor}) × (H / {divisionFactor}) = Sq.Ft
-            </span>
-          </div>
+
 
           <button
             type="button"
